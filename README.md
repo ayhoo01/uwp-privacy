@@ -1,6 +1,6 @@
 # Privacy Policy for Universal Web Player (UWP)
 
-**Last updated:** December 2026
+**Last updated:** December 27.12.2026
 
 Universal Web Player (UWP) respects your privacy. This extension is designed to work completely locally on your device.
 
@@ -19,4 +19,4 @@ All user preferences (such as skip duration, subtitle size, subtitle position, p
 UWP does not use any third-party analytics, advertising networks, tracking scripts, or external servers.
 
 ## Contact
-If you have any questions about this Privacy Policy, you can contact the developer at: **[uwp.player@outlook.com]**
+If you have any questions about this Privacy Policy, you can contact the developer at: **uwp.player@outlook.com**
